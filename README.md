@@ -1,16 +1,57 @@
-## Hi there 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=30&duration=2500&pause=300&color=FF00FF&center=true&vCenter=true&width=500&lines=maksimus34aka-ctrl;CONTROL_TERMINAL;GUESS_NUMBER_7x" />
+</h1>
 
-<!--
-**maksimus34aka-ctrl/maksimus34aka-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://img.shields.io/badge/🎮-STYLE-CONTROL-FF00FF?style=for-the-badge&logo=codefactor" />
+  <img src="https://img.shields.io/badge/🔢-GUESS_NUMBER-00FFFF?style=for-the-badge" />
+</p>
 
-Here are some ideas to get you started:
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│  ██████╗ ██████╗ ███╗   ██╗████████╗██████╗  ██████╗ ██╗                  │
+│ ██╔════╝██╔═══██╗████╗  ██║╚══██╔══╝██╔══██╗██╔════╝ ██║                  │
+│ ██║     ██║   ██║██╔██╗ ██║   ██║   ██████╔╝██║  ███╗██║                  │
+│ ██║     ██║   ██║██║╚██╗██║   ██║   ██╔══██╗██║   ██║██║                  │
+│ ╚██████╗╚██████╔╝██║ ╚████║   ██║   ██║  ██║╚██████╔╝███████╗             │
+│  ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚══════╝             │
+└────────────────────────────────────────────────────────────────────────────┘
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+┌──────────────────────────────────────────────────────────────────────────┐
+│  [🎛️] CONTROL_PANEL                                                       │
+│  ═════════════════════════════════════════════════════════════════════   │
+│  • Operator      : maksimus34aka-ctrl                                    │
+│  • System        : GUESS_NUMBER_7x                                       │
+│  • Repos         : 94                                                    │
+│  • Stars         : 3,124                                                 │
+│  • Languages     : Python, Go, Rust, C#, JS, TS, Java                    │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  [🎲] GUESS_NUMBER_7x FEATURES                                            │
+│  ═════════════════════════════════════════════════════════════════════   │
+│  • Random number between 1 and 100 (or custom range)                     │
+│  • Difficulty levels: Easy (1-50), Medium (1-100), Hard (1-200)          │
+│  • Limited attempts based on difficulty                                  │
+│  • Hints: "Too high / Too low"                                           │
+│  • Score tracking (best score / fewest attempts)                         │
+│  • Play again option                                                     │
+│  • Input validation                                                      │
+│  • 7 languages – same core logic                                         │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  [📊] SYSTEM_LOGS                                                         │
+│  ═════════════════════════════════════════════════════════════════════   │
+│  Python     ████████████████████░░░░░░  77%                               │
+│  Go         ████████████████░░░░░░░░░░  64%                               │
+│  Rust       ██████████████░░░░░░░░░░░░  56%                               │
+│  C#         ██████████░░░░░░░░░░░░░░░░  45%                               │
+└──────────────────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════════════════╗
+║  📡 CONTROL_LINK                                                          ║
+║  ═══════════════════════════════════════════════════════════════════════║
+║  Telegram  : @maksimus34ctrl                                            ║
+║  GitHub    : github.com/maksimus34aka-ctrl                              ║
+╚══════════════════════════════════════════════════════════════════════════╝
